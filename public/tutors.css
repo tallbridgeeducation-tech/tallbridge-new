@@ -1,0 +1,177 @@
+.tutors-page { background: #fdfbf4; }
+.tutor-profile-page { background: #f1fcf9; }
+.tutor-header { width: min(calc(100% - 40px), 1150px); }
+.tutor-header nav { display: flex; align-items: center; gap: clamp(10px, 3vw, 28px); font-size: .9rem; font-weight: 700; }
+.tutor-header nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.tutor-header nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.signup-link { background: var(--lime); padding: 0 14px; border-radius: 8px; }
+.tutor-main { width: min(calc(100% - 40px), 1150px); margin-inline: auto; padding: 46px 0 72px; }
+.tutor-main h1 { font-size: clamp(2.6rem, 5.6vw, 4.5rem); line-height: .99; letter-spacing: -.045em; text-wrap: initial; }
+.tutor-main p { line-height: 1.55; }
+.directory-intro {
+  background: linear-gradient(115deg, #e6ff81, #f5fbba 66%, #ffe39b);
+  border-radius: 18px;
+  padding: clamp(22px, 4vw, 44px);
+  margin-bottom: 24px;
+}
+.directory-intro p { color: #44314d; font-size: 1.1rem; margin: 14px 0 0; }
+.filters { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
+.filters label, .time-panel label { display: grid; gap: 6px; font-size: .875rem; font-weight: 700; }
+.tutor-main select {
+  min-height: 45px;
+  font: 400 .96rem system-ui, sans-serif;
+  color: #302039;
+  border: 1px solid #c8bacc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background-color: #fff;
+  padding-inline-end: var(--select-arrow-space, 12px);
+}
+.filters select { min-width: 184px; }
+.text-button { color: #52366a; border: 0; background: transparent; min-height: 45px; padding: 0 8px; cursor: pointer; text-decoration: underline; font: 650 .875rem system-ui, sans-serif; }
+.results-count { margin: 25px 0 12px; color: #615269; font-size: .875rem; }
+.tutor-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.tutor-card, .panel {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #e2dbe4;
+  border-radius: 14px;
+  padding: 20px;
+}
+.tutor-card {
+  --card-accent: #dfff67;
+  --tag-background: #f0fac7;
+  display: flex;
+  flex-direction: column;
+  border-top: 4px solid var(--card-accent);
+}
+.tutor-card:nth-child(3n + 2) { --card-accent: #9cebd9; --tag-background: #def8ef; }
+.tutor-card:nth-child(3n) { --card-accent: #d0b4ff; --tag-background: #f0e6ff; }
+.card-heading, .profile-heading { display: flex; align-items: center; gap: 13px; }
+.card-heading img, .profile-heading img { border-radius: 50%; object-fit: cover; object-position: 50% 20%; background: #eee7ef; flex-shrink: 0; }
+.card-heading h2 { margin: 0 0 3px; font-size: 1.16rem; }
+.card-heading p { margin: 0; font-size: .875rem; color: #615269; }
+.card-role { font-weight: 700; font-size: .875rem; margin: 17px 0 0; }
+.card-summary { margin: 6px 0 12px; color: #514558; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 15px; list-style: none; }
+.tags li { background: var(--tag-background, #d9f6ec); border-radius: 5px; padding: 5px 8px; color: #523663; font-size: .875rem; }
+.tutor-button { display: grid; place-items: center; min-height: 44px; width: 100%; text-align: center; padding: 8px 12px; border-radius: 8px; background: #432756; border: 1px solid #432756; color: white; cursor: pointer; font: 700 .91rem system-ui, sans-serif; }
+.tutor-button:hover { background: #59386d; }
+.tutor-button:disabled { background: #ddd5e1; border-color: #ddd5e1; color: #53495a; cursor: default; }
+.tutor-button.secondary { background: #fff; color: #432756; margin-top: auto; }
+.tutor-button.secondary:hover { background: #f3edf6; }
+.empty { grid-column: 1 / -1; margin: 0; padding: 22px; border: 1px dashed #c8bacc; border-radius: 12px; }
+.back-link { display: inline-block; text-decoration: underline; text-underline-offset: 4px; font-size: .9rem; font-weight: 700; margin-bottom: 24px; }
+.profile-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(310px, 370px); gap: clamp(25px, 5vw, 64px); align-items: start; }
+.profile-info section { border-top: 1px solid #e2dbe4; padding: 20px 0 4px; }
+.profile-info section h2, .panel h2 { margin: 0; font-size: 1.16rem; }
+.profile-heading { margin-bottom: 26px; padding: clamp(16px, 3vw, 28px); border-radius: 15px; background: linear-gradient(115deg, #a5efdb, #d1faed); }
+.profile-heading h1 { margin: 0; font-size: clamp(2.2rem, 4.5vw, 3.6rem); }
+.profile-heading p { margin: 5px 0; }
+.profile-role { font-weight: 700; }
+.tutor-main .muted { color: #66596c; font-size: .875rem; }
+.lesson-list { padding-left: 22px; line-height: 1.75; }
+.profile-info h2 + .tags { margin-top: 12px; }
+.profile-side { display: grid; gap: 14px; }
+.intro-video video { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; display: block; margin-top: 12px; border-radius: 8px; background: #2d1c36; }
+.intro-video p { margin: 8px 0 0; }
+.booking { border-top: 4px solid #ae85f5; }
+.booking > p { margin: 5px 0 14px; }
+.trial-price strong { font-size: 1.3rem; }
+.trial-price span { margin-left: 4px; color: #66596c; font-size: .875rem; }
+.time-panel label { margin-bottom: 6px; }
+.time-panel fieldset { margin: 0 0 16px; padding: 0; border: 0; }
+.time-panel legend { font-weight: 700; font-size: .875rem; margin-bottom: 6px; padding: 0; }
+.slots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.slots label { position: relative; margin: 0; cursor: pointer; }
+.slots input { position: absolute; inset: 0; margin: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.slots span { display: grid; place-items: center; min-height: 44px; border: 1px solid #c8bacc; border-radius: 7px; }
+.slots input:checked + span { background: #e9f7be; border-color: #657a25; }
+.slots input:focus-visible + span { outline: 2px solid #77538d; outline-offset: 2px; }
+.trial-dialog h2 { font-size: 1.85rem; }
+.trial-dialog dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 13px; }
+.trial-dialog dt { font-weight: 700; }
+.trial-dialog dd { margin: 0; }
+@media (max-width: 840px) { .tutor-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 680px) { .profile-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .tutor-main { padding-top: 26px; }
+  .tutor-grid { grid-template-columns: 1fr; }
+  .filters label { flex: 1; min-width: 128px; }
+  .filters select { width: 100%; min-width: 0; }
+}
+@media (max-width: 410px) {
+  .tutor-header .brand { gap: 5px; }
+}
+.schedule-dialog {
+  width: min(750px, calc(100% - 24px));
+  padding: clamp(19px, 4vw, 32px);
+  max-height: calc(100dvh - 30px);
+  background: #f4edff;
+  border-top: 5px solid #aa7cf3;
+}
+.schedule-dialog h2 { padding-right: 30px; }
+.schedule-dialog > .muted { margin: 5px 0 22px; }
+.schedule-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.calendar-nav { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 9px; }
+.calendar-nav h3 { margin: 0; font: 700 1rem system-ui, sans-serif; }
+.calendar-nav button, .calendar-days button {
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: #432756;
+  background: #eee6f4;
+  cursor: pointer;
+  font: 650 .875rem system-ui, sans-serif;
+}
+.calendar-nav button { min-width: 44px; font-size: 1.35rem; }
+.calendar-nav button:disabled, .calendar-days button:disabled { background: transparent; color: #736a77; cursor: default; }
+.calendar-days button:disabled { font-weight: 400; }
+.calendar-days button:not(:disabled):hover, .calendar-nav button:not(:disabled):hover { background: #e0d3ea; border-color: #a98ab9; }
+.calendar-weekdays, .calendar-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; gap: 3px; }
+.calendar-weekdays { margin-bottom: 5px; font-size: .8rem; color: #65586c; }
+.calendar-days button { padding: 0; }
+.calendar-days button[aria-pressed="true"], .calendar-days button[aria-pressed="true"]:hover { background: #432756; color: white; }
+.time-panel { padding: 16px; border: 1px solid #e0d7e4; background: #fff; border-radius: 12px; }
+.time-panel h3 { margin: 0 0 14px; font: 700 1rem system-ui, sans-serif; }
+.time-panel select { width: 100%; }
+.time-panel p { margin: 8px 0 12px; }
+#availability-message:empty { margin-top: 12px; }
+@media (max-width: 640px) {
+  .schedule-layout { grid-template-columns: 1fr; gap: 14px; }
+}
+
+.kids-tutors-page { background: #fffdf5; }
+.kids-tutors-page .directory-intro { background: linear-gradient(110deg, #ffe48b, #ffdcb9 64%, #ffd2ea); }
+.kids-tutors-page .tutor-card:nth-child(3n + 2) { --card-accent: #ffa9ce; --tag-background: #ffe6f2; }
+.kids-tutors-page .tutor-card:nth-child(3n) { --card-accent: #8fddff; --tag-background: #dff5ff; }
+.kids-tutors-page .profile-heading { background: #ffe8ad; }
+.tutor-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 var(--avatar-size);
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  border-radius: 40% 50% 45% 48%;
+  background: var(--card-accent, #c7f36b);
+  color: #362148;
+  font: 750 calc(var(--avatar-size) * .29) system-ui, sans-serif;
+}
+
+.tutor-header nav { min-width: 0; flex-wrap: wrap; justify-content: end; }
+.filters label, .filters select, .time-panel select { min-width: 0; }
+.filters label { max-width: 100%; }
+.card-heading > div, .profile-heading > div { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .tutor-main, .tutor-header { width: calc(100% - 28px); }
+  .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .filters label { min-width: 0; }
+  .tutor-main select { width: 100%; font-size: 1rem; }
+  .filters .text-button { justify-self: start; }
+  .profile-heading { align-items: flex-start; }
+  .profile-heading :is(img, .tutor-avatar) { width: 62px; height: 62px; flex-basis: 62px; }
+  .schedule-dialog { max-block-size: calc(100dvh - 22px); overscroll-behavior: contain; }
+  .calendar-weekdays { font-size: .72rem; }
+  .trial-dialog dl { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+}
+@media (max-width: 360px) { .filters { grid-template-columns: 1fr; } }

@@ -1,0 +1,140 @@
+.student-page { background: #f7f4fb; color: #2b1b3a; }
+.student-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: min(calc(100% - 32px), 1210px); margin-inline: auto; min-height: 68px; }
+.student-layout { display: grid; grid-template-columns: minmax(154px, 195px) minmax(0, 1fr); gap: clamp(16px, 3vw, 36px); width: min(calc(100% - 32px), 1210px); margin: 15px auto 70px; }
+.student-nav { display: grid; align-content: start; gap: 5px; padding: 8px 0; }
+.student-nav a { display: flex; align-items: center; min-height: 44px; padding: 7px 12px; border-radius: 8px; font-size: .94rem; font-weight: 700; }
+.student-nav a:hover, .student-nav a[aria-current="page"] { background: #ede3f6; }
+.student-nav a[aria-current="page"] { box-shadow: inset 3px 0 #694590; }
+.student-main { min-width: 0; overflow-wrap: anywhere; }
+.student-main:focus { outline: none; }
+.portal-heading { margin-bottom: 16px; }
+.portal-heading h1 { font-size: clamp(1.875rem, 3vw, 2.5rem); line-height: 1.15; }
+.portal-heading p { margin: 0 0 8px; color: #594767; line-height: 1.5; }
+.portal-heading p:last-child { margin: 8px 0 0; }
+.student-main h2 { margin: 19px 0 9px; font-size: clamp(1.11rem, 2.5vw, 1.38rem); }
+.student-main h3 { margin: 0; font-size: 1.05rem; }
+.portal-next { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; padding: clamp(16px, 3.5vw, 28px); border-radius: 13px; background: #fff; border: 1px solid #e6dce9; }
+.portal-next h2 { margin: 5px 0 7px; font-size: clamp(1.125rem, 2vw, 1.375rem); }
+.portal-next p { margin: 0; line-height: 1.45; }
+.portal-next p:first-child { color: #594767; font-size: .88rem; font-weight: 750; }
+.student-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 7px 12px; border: 0; border-radius: 8px; background: #e3fb9a; color: #322148; font: 750 .91rem/1.25 "DM Sans", Arial, sans-serif; text-align: center; cursor: pointer; }
+.student-button:hover { background: #ecfbbd; }
+.student-text-link { display: inline-flex; align-items: center; min-height: 34px; width: fit-content; color: #593877; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.portal-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin: 0 0 15px; }
+.portal-stats div, .portal-panel, .portal-history { background: #fff; border: 1px solid #e6dce9; border-radius: 11px; }
+.portal-stats div { padding: 12px 13px; }
+.portal-stats dt { color: #5f4c6c; font-size: .88rem; font-weight: 700; }
+.portal-stats dd { margin: 4px 0 0; font-size: clamp(1.15rem, 3vw, 1.75rem); font-weight: 800; }
+.portal-stats small { display: block; color: #5f4c6c; font-size: .8rem; font-weight: 500; }
+.portal-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-block: 13px; }
+.portal-panel { padding: clamp(13px, 3vw, 22px); }
+.portal-panel h2 { margin-top: 0; }
+.portal-panel p, .portal-lesson p { margin: 6px 0; line-height: 1.5; }
+.portal-example { color: #594767; }
+.portal-lesson { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; align-items: start; padding: 12px 14px; }
+.portal-lesson + .portal-lesson { border-top: 1px solid #ede6ef; }
+.portal-lesson > a, .portal-lesson > button, .portal-lesson details { grid-column: 1 / -1; justify-self: start; }
+.portal-lesson summary { width: fit-content; min-height: 34px; padding-block: 7px; color: #593877; font-weight: 700; cursor: pointer; }
+.portal-status { display: inline-block; padding: 4px 7px; border-radius: 6px; background: #eee8f5; color: #48345b; font-size: .78rem; font-weight: 750; }
+.portal-status.attended { background: #e6f5c8; color: #354a1e; }
+.portal-status.missed { background: #fde8d9; color: #702e16; }
+.portal-more { margin-top: 4px; }
+.portal-milestones { margin: 4px 0 9px; padding: 0; list-style: none; }
+.portal-milestones li { display: flex; justify-content: space-between; align-items: flex-start; gap: 7px 12px; flex-wrap: wrap; padding-block: 9px; border-bottom: 1px solid #ede6ef; }
+.portal-milestones li p { margin: 4px 0 0; color: #594767; }
+.portal-note { font-size: .875rem; color: #594767; }
+.portal-report { margin-top: 12px; }
+.portal-report-head { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.portal-panel label { display: grid; gap: 4px; font-size: .88rem; font-weight: 700; }
+.portal-panel select { max-inline-size: 100%; min-inline-size: 0; min-height: 44px; padding: 6px; border: 1px solid #bbb0c2; border-radius: 7px; background-color: #fff; color: inherit; font: 400 1rem "DM Sans", Arial, sans-serif; padding-inline-end: var(--select-arrow-space, 12px); }
+#issue-form { display: grid; gap: 9px; }
+#issue-form button { justify-self: start; }
+#case-status:empty { display: none; }
+@media (max-width: 760px) {
+  .student-layout { grid-template-columns: minmax(0, 1fr); margin-top: 4px; }
+  .student-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; padding: 0; }
+  .student-nav a { justify-content: center; padding: 6px 4px; text-align: center; }
+  .student-nav a[aria-current="page"] { box-shadow: inset 0 -3px #694590; }
+}
+@media (max-width: 480px) {
+  .portal-pair { grid-template-columns: 1fr; }
+  .portal-stats { gap: 5px; }
+  .portal-stats div { padding: 8px 6px; }
+}
+@media print {
+  .student-header, .student-nav, .portal-heading, .student-main > :not(.portal-report), .portal-report [data-print], .lizzy-widget { display: none !important; }
+  .student-layout { display: block; width: 100%; margin: 0; }
+  .portal-report { padding: 0; border: 0; }
+  .student-page { background: white; }
+}
+
+/* Dashboard shell and welcome banner */
+.student-page { background: #f8f6fc; }
+.student-layout { gap: clamp(16px, 2.6vw, 32px); }
+.student-nav { background: #fff; border: 1px solid #e6dce9; padding: 10px; border-radius: 14px; align-self: start; }
+.student-nav a { border-radius: 8px; }
+.student-nav a:hover { background: #f5f1f8; }
+.student-nav a[aria-current="page"] { background: #f0f8dc; color: #322148; box-shadow: none; }
+.portal-welcome { margin: 0 0 20px; padding: 4px 0 14px; border-bottom: 1px solid #e6dce9; }
+.portal-welcome h1 { margin: 0; font-size: clamp(1.875rem, 3vw, 2.5rem); line-height: 1.15; }
+.portal-stats { gap: 10px; }
+.portal-stats div { border-radius: 14px; }
+.portal-stats div:nth-child(1) { background: #eee5ff; }
+.portal-stats div:nth-child(2) { background: #edf8d7; }
+.portal-stats div:nth-child(3) { background: #fbe8f2; }
+.portal-attendance { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.portal-ring { grid-area: 1 / 2 / 3 / 3; align-self: center; margin-left: 5px; width: 34px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #eee5ff 49%, transparent 51%), conic-gradient(#694590 var(--attendance), #d8c7ee 0); }
+@media (max-width: 760px) {
+  .student-nav { padding: 5px; border-radius: 13px; }
+}
+@media (max-width: 560px) {
+  .portal-ring { display: none; }
+}
+@media print {
+  .portal-stats div { background: white !important; }
+}
+
+.portal-overview-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 31%); gap: 16px; align-items: start; }
+.portal-learning { grid-column: 1; grid-row: 1; min-width: 0; }
+.portal-learning > h2:first-child { margin-top: 0; }
+.portal-schedule { grid-column: 2; grid-row: 1; display: grid; gap: 12px; min-width: 0; }
+.portal-calendar { padding: 16px; }
+.calendar-days { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: 3px; margin-top: 12px; text-align: center; font-size: .875rem; }
+.calendar-days strong { font-size: .75rem; }
+.calendar-day { position: relative; border-radius: 7px; display: grid; place-items: center; min-height: 29px; }
+.calendar-day.scheduled { background: #caf29e; color: #263e19; }
+.calendar-day.completed { background: #eee5ff; }
+.calendar-day.completed b { position: absolute; top: -4px; right: 2px; color: #593877; font-size: .8rem; }
+.calendar-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 1070px) {
+  .portal-learning .portal-pair { grid-template-columns: 1fr; }
+  .portal-learning .portal-ring { display: none; }
+}
+@media (max-width: 760px) {
+  .portal-overview-grid { display: flex; flex-direction: column; }
+  .portal-schedule, .portal-learning { width: 100%; }
+  .portal-schedule .portal-next { order: -1; }
+}
+
+.portal-contact details { margin-top: 14px; border-top: 1px solid #e6dce9; }
+.portal-contact summary { display: list-item; width: fit-content; padding-block: 10px; color: #593877; font-weight: 700; cursor: pointer; }
+.portal-contact img { display: block; width: min(100%, 320px); height: auto; margin-block: 10px; border: 1px solid #e6dce9; border-radius: 10px; }
+
+.learning-path { margin-block: 14px; }
+.path-track { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; margin: 18px 0; padding: 0; }
+.path-step { position: relative; display: grid; align-content: start; justify-items: center; gap: 5px; padding-inline: 3px; text-align: center; font-size: .875rem; }
+.path-step:not(:last-child)::after { content: ""; position: absolute; top: 16px; inset-inline-start: 50%; width: 100%; height: 2px; background: #dfd7e6; }
+.path-step.completed::after { background: #83a751; }
+.path-number { position: relative; z-index: 1; display: grid; place-items: center; inline-size: 34px; block-size: 34px; border: 1px solid #dfd7e6; border-radius: 50%; background: #f7f4fb; font-weight: 750; }
+.path-step.completed .path-number { background: #e6f5c8; border-color: #83a751; }
+.path-step.current .path-number { background: #eee5ff; border: 2px solid #694590; }
+.path-step small { color: #594767; }
+.path-practice { padding: 14px; border-radius: 10px; background: #f7f4fb; }
+.path-details details { border-top: 1px solid #ede6ef; padding: 10px 0; }
+.path-details summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 960px) {
+  .path-track { grid-template-columns: 1fr; }
+  .path-step { grid-template-columns: 34px minmax(0, 1fr); justify-items: start; gap: 2px 10px; min-height: 56px; text-align: start; }
+  .path-number { grid-row: span 2; }
+  .path-step:not(:last-child)::after { top: 16px; inset-inline-start: 19px; width: 2px; height: 100%; }
+}

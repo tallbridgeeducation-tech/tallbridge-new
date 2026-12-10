@@ -1,0 +1,54 @@
+.business-page { background: #f6f7f7; color: #202d3d; }
+.business-width, .business-header { width: min(calc(100% - 36px), 1130px); margin-inline: auto; }
+.business-header nav { display: flex; align-items: center; gap: clamp(12px, 3vw, 26px); font-size: .9rem; font-weight: 700; }
+.business-header nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.business-header nav a:hover, .business-header nav a[aria-current] { text-decoration: underline; text-underline-offset: 5px; }
+.biz-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .8fr); align-items: center; gap: clamp(20px, 4vw, 44px); background: linear-gradient(110deg, #142131f8, #233747eb 62%, #233747bd), url("media/business-coaching.webp") 62% center / cover; color: #fff; border-radius: 22px; padding: clamp(24px, 4vw, 52px); }
+.biz-hero h1 { font-size: clamp(2.65rem, 5.7vw, 5.15rem); line-height: .99; text-wrap: balance; }
+.biz-lead { line-height: 1.55; max-width: 47ch; margin: 17px 0 23px; }
+.biz-button { display: inline-flex; justify-content: center; align-items: center; min-height: 46px; padding: 10px 16px; text-align: center; font-weight: 750; background: #a7d8cd; color: #173134; border-radius: 8px; }
+.biz-button:hover { background: #c1e8df; }
+.biz-section { margin-block: clamp(32px, 5vw, 58px); }
+.business-width h2 { margin: 0 0 15px; font: 500 clamp(1.9rem, 4vw, 3.15rem)/1.04 Newsreader, Georgia, serif; letter-spacing: -.025em; }
+.business-width p, .business-width li { line-height: 1.55; }
+.biz-coaching { padding: clamp(20px, 4vw, 37px); background: #e5eeed; border-radius: 15px; }
+.biz-coaching ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 22px; padding-inline-start: 1.4rem; margin: 0; }
+.biz-coaching li::marker { color: #255d57; font-weight: 750; }
+.biz-coaching li span { display: block; }
+.biz-industries { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.biz-industries li { border: 1px solid #cee1de; background: #fff; padding: 7px 12px; border-radius: 8px; }
+.biz-cta { display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #1d3442; color: #fff; border-radius: 15px; padding: clamp(19px, 4vw, 38px); margin-bottom: 85px; }
+.biz-cta p { margin: 0; }
+.biz-cta .biz-button { flex-shrink: 0; }
+@media (max-width: 760px) { .biz-hero { grid-template-columns: 1fr; } .biz-cta { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 600px) { .biz-coaching ol { grid-template-columns: 1fr; } }
+
+.biz-actions, .biz-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.biz-button-secondary { background: #fff; color: #24334b; }
+.biz-outcomes { color: #fff; text-shadow: 0 1px 3px #101c2a; }
+.business-width .biz-outcomes h2 { font: 750 1.15rem system-ui, sans-serif; letter-spacing: 0; margin-bottom: 10px; }
+.biz-outcomes ul { margin: 0; padding-left: 1.2rem; }
+.biz-outcomes li::marker { color: #a7d8cd; }
+.biz-outcomes li + li { margin-top: 6px; }
+.biz-tabs { margin: 14px 0 12px; }
+.biz-tabs button { min-height: 44px; padding: 7px 12px; border: 1px solid #c7cadf; border-radius: 8px; color: #25344b; background: #fff; font: 700 .9rem system-ui, sans-serif; cursor: pointer; }
+.biz-tabs button:hover, .biz-tabs button[aria-selected="true"] { border-color: #405882; background: #dbe9ff; }
+.biz-scene { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(16px, 5vw, 46px); background: #e9eff4; padding: clamp(20px, 4vw, 36px); border-radius: 16px; }
+.biz-scene[hidden] { display: none; }
+.biz-scene h3 { margin: 0; font: 500 clamp(1.65rem, 3.6vw, 2.55rem)/1.1 Newsreader, Georgia, serif; }
+.biz-dialogue { display: grid; gap: 8px; }
+.biz-dialogue p { margin: 0 14% 0 0; padding: 9px 12px; border-radius: 9px; background: #fff; overflow-wrap: anywhere; }
+.biz-dialogue p + p { background: #d9ece6; margin: 0 0 0 14%; }
+.biz-dialogue strong { display: block; font-size: .86rem; }
+@media (max-width: 670px) { .biz-scene { grid-template-columns: 1fr; } }
+
+@media (max-width: 520px) {
+  .business-width, .business-header { width: calc(100% - 28px); }
+  .biz-hero { padding: 19px; gap: 19px; }
+  .biz-hero h1 { font-size: clamp(2.2rem, 8.2vw, 3.2rem); }
+  .biz-actions .biz-button { flex: 1 1 100%; }
+  .biz-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .biz-dialogue p { margin-inline-end: 8%; }
+  .biz-dialogue p + p { margin-inline: 8% 0; }
+  .biz-cta .biz-button { width: 100%; }
+}

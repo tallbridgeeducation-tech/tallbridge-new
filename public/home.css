@@ -1,0 +1,37 @@
+.home-width { width: min(calc(100% - 40px), 1130px); margin-inline: auto; }
+.home-section { margin-block: clamp(40px, 7vw, 88px); }
+.home-section h2, .home-formula h2 {
+  margin: 0;
+  font: 500 clamp(2rem, 4.6vw, 4rem)/1.02 Newsreader, Georgia, serif;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.home-page .site-menu [aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+.home-about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 6vw, 72px); align-items: center; }
+.home-eyebrow { margin: 0 0 12px; font-size: .94rem; font-weight: 750; color: #5b376e; }
+.home-about-copy p { margin: 0; line-height: 1.6; max-width: 58ch; }
+.home-about-copy p + p { margin-top: 12px; }
+.home-pathways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; margin-top: 18px; }
+.home-pathway { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #d8cec5; border-radius: 15px; background: #fff9e5; }
+.home-pathway:nth-child(2) { background: #f3eafc; }
+.home-pathway:nth-child(3) { background: #e4f6f1; }
+.home-pathway img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.home-pathway > div { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+.home-pathway h3 { margin: 0; font-size: clamp(1.06rem, 2vw, 1.4rem); }
+.home-pathway p { margin: 7px 0 12px; line-height: 1.55; }
+.home-pathway a { display: inline-flex; align-items: center; width: fit-content; min-height: 44px; font-weight: 750; text-decoration: underline; text-underline-offset: 4px; }
+.home-pathway a { margin-top: auto; }
+.home-formula { padding: clamp(20px, 5vw, 48px); margin-bottom: 62px; background: #33224a; color: #fffaf4; border-radius: 18px; scroll-margin-block-start: 20px; }
+.home-formula p { line-height: 1.55; margin: 8px 0 18px; }
+.home-formula ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 24px; padding-inline-start: 1.3rem; margin: 0 0 22px; }
+.home-formula li::marker { color: var(--lime); font-weight: 800; }
+.home-formula li span { display: block; line-height: 1.55; margin-top: 4px; }
+@media (max-width: 760px) {
+  .home-about { grid-template-columns: 1fr; }
+  .home-pathways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .home-width { width: calc(100% - 28px); }
+  .home-pathways, .home-formula ol { grid-template-columns: 1fr; }
+  .home-pathway > div { padding: 15px; }
+}
